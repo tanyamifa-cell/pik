@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" fill="none">
+  <rect x="8" y="17" width="184" height="68" rx="18" fill="#FFFDF8" stroke="#2F6BFF" stroke-width="3"/>
+  <circle cx="28" cy="42" r="4" fill="#FF7A5C"/>
+  <circle cx="28" cy="56" r="4" fill="#FFD25A"/>
+  <circle cx="28" cy="70" r="4" fill="#2BB58B"/>
+  <text x="116" y="53" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#111B3D">x² + y² = r²</text>
+  <text x="116" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#6F768B" letter-spacing="1.2">ГЕОМЕТРИЯ</text>
+  <path d="M178 5l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#FFD25A"/>
+</svg>

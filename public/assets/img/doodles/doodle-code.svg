@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" fill="none">
+  <rect x="22" y="12" width="96" height="64" rx="10" fill="#1C2952" stroke="#111B3D" stroke-width="3.5"/>
+  <circle cx="36" cy="25" r="3.5" fill="#FF7A5C"/>
+  <circle cx="47" cy="25" r="3.5" fill="#FFD25A"/>
+  <circle cx="58" cy="25" r="3.5" fill="#2BB58B"/>
+  <path d="M35 42H105" stroke="#FFFDF8" stroke-width="2" opacity=".16"/>
+  <text x="70" y="62" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="24" font-weight="700" fill="#FFD25A">&lt;/&gt;</text>
+  <path d="M12 86H128L116 72H24L12 86Z" fill="#FFFDF8" stroke="#111B3D" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M55 79H85" stroke="#111B3D" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+  <path d="M20 22l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#FF7A5C"/>
+</svg>

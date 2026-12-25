@@ -1,0 +1,3 @@
+# Локальная база (в Docker пересоздаётся скриптом scripts/seed.php)
+/storage/*.sqlite
+/storage/*.sqlite-*

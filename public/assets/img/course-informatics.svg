@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" fill="none">
+  <rect width="360" height="190" fill="#DCF4EC"/>
+  <circle cx="306" cy="44" r="46" fill="#2BB58B" opacity=".14"/>
+  <path d="M24 160C58 144 88 152 118 166" stroke="#2BB58B" stroke-opacity=".32" stroke-width="3" stroke-linecap="round"/>
+
+  <g>
+    <rect x="38" y="34" width="212" height="122" rx="18" fill="#111B3D"/>
+    <circle cx="58" cy="52" r="4" fill="#FF7A5C"/>
+    <circle cx="72" cy="52" r="4" fill="#FFD25A"/>
+    <circle cx="86" cy="52" r="4" fill="#2BB58B"/>
+    <path d="M48 64H240" stroke="#FFFDF8" stroke-opacity=".14" stroke-width="1.5"/>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700">
+      <text x="58" y="86" fill="#FFD25A">def</text>
+      <text x="94" y="86" fill="#FFFDF8">solve(n):</text>
+      <text x="58" y="106" fill="#7FA4FF">if</text>
+      <text x="82" y="106" fill="#FFFDF8">n &lt;= 1:</text>
+      <text x="82" y="126" fill="#7FE0BE">return</text>
+      <text x="136" y="126" fill="#FFD25A">n</text>
+      <text x="58" y="146" fill="#FF7A5C">return</text>
+      <text x="112" y="146" fill="#FFFDF8">solve(n - 1) + solve(n - 2)</text>
+    </g>
+  </g>
+
+  <g stroke="#2BB58B" stroke-width="3" stroke-linecap="round">
+    <path d="M286 116L312 84L328 108"/>
+    <path d="M286 116L270 150M312 84L290 58"/>
+  </g>
+  <g fill="#FFFDF8" stroke="#2BB58B" stroke-width="4">
+    <circle cx="286" cy="116" r="10"/>
+    <circle cx="312" cy="84" r="9"/>
+    <circle cx="328" cy="108" r="7"/>
+    <circle cx="270" cy="150" r="8"/>
+    <circle cx="290" cy="58" r="7"/>
+  </g>
+  <g transform="translate(256 42) rotate(8)">
+    <rect width="68" height="34" rx="11" fill="#FFFDF8" stroke="#2BB58B" stroke-width="2.5"/>
+    <text x="34" y="23" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700" fill="#187C60">&lt;/&gt;</text>
+  </g>
+  <path d="M322 138l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#FFD25A"/>
+</svg>
